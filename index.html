@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">MyShop</div>
+        <div class="cart" id="#cartSidebar" onclick="toggleCart()">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <p id="count">0</p>
+        </div>
+    </header>
+
+    <!-- Container المنتجات -->
+    <div class="container">
+        <div id="root"></div>
+
+        <!-- Sidebar Cart -->
+        <div class="sidebar" id="cartSidebar">
+            <div class="head">My Cart</div>
+            <div id="cartItem"></div>
+            <div class="foot">
+                <h3>Total:</h3>
+                <h3 id="total">$ 0.00</h3>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast"></div>
+
+    <!-- Modal تفاصيل المنتج -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img id="modalImg" src="" alt="">
+            <h2 id="modalTitle"></h2>
+            <p id="modalPrice"></p>
+            <p id="modalDescription">Lorem ipsum dolor sit amet.</p>
+            <div class="modal-buttons">
+                <button onclick="addtocartFromModal()">Add to Cart</button>
+                <button onclick="addToWishlistFromModal()">Wishlist ❤️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
